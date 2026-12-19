@@ -1,0 +1,24 @@
+apiVersion: templates.gatekeeper.sh/v1
+kind: ConstraintTemplate
+metadata:
+  name: pdnoprivileged
+spec:
+  crd:
+    spec:
+      names:
+        kind: PDNoPrivileged
+      validation:
+        openAPIV3Schema:
+          type: object
+  targets:
+    - target: admission.k8s.gatekeeper.sh
+      rego: |
+        package pdnoprivileged
+
+        violation[{"msg": msg}] {
+          field := ["containers", "initContainers", "ephemeralContainers"][_]
+          container := input.review.object.spec[field][_]
+          ctx := object.get(container, "securityContext", {})
+          ctx.privileged == true
+          msg := sprintf("pd-no-privileged failed for %s", [container.name])
+        }

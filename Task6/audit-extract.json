@@ -1,0 +1,57 @@
+[
+  {
+    "action": "Доступ к секретам",
+    "time": "2026-12-19T14:25:11.139412Z",
+    "user": "minikube-user",
+    "impersonatedUser": "system:serviceaccount:secure-ops:monitoring",
+    "verb": "list",
+    "namespace": "kube-system",
+    "resource": "secrets",
+    "name": null,
+    "code": 403
+  },
+  {
+    "action": "Создание privileged-pod",
+    "time": "2026-12-19T14:25:11.743585Z",
+    "user": "minikube-user",
+    "impersonatedUser": null,
+    "verb": "create",
+    "namespace": "secure-ops",
+    "resource": "pods",
+    "name": "privileged-pod",
+    "code": 201
+  },
+  {
+    "action": "Создание privileged-pod",
+    "time": "2026-12-19T14:25:11.750583Z",
+    "user": "system:kube-scheduler",
+    "impersonatedUser": null,
+    "verb": "create",
+    "namespace": "secure-ops",
+    "resource": "pods",
+    "name": "privileged-pod",
+    "code": 201
+  },
+  {
+    "action": "Вызов exec",
+    "time": "2026-12-19T14:25:12.917792Z",
+    "user": "minikube-user",
+    "impersonatedUser": null,
+    "verb": "get",
+    "namespace": "kube-system",
+    "resource": "pods",
+    "name": "coredns-559f6c778d-c9l9b",
+    "code": 101
+  },
+  {
+    "action": "Создание RoleBinding",
+    "time": "2026-12-19T14:25:14.063075Z",
+    "user": "minikube-user",
+    "impersonatedUser": null,
+    "verb": "create",
+    "namespace": "secure-ops",
+    "resource": "rolebindings",
+    "name": "escalate-binding",
+    "code": 201
+  }
+]
