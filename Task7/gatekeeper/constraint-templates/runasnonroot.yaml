@@ -1,0 +1,49 @@
+apiVersion: templates.gatekeeper.sh/v1
+kind: ConstraintTemplate
+metadata:
+  name: pdnonroot
+spec:
+  crd:
+    spec:
+      names:
+        kind: PDNonRoot
+      validation:
+        openAPIV3Schema:
+          type: object
+  targets:
+    - target: admission.k8s.gatekeeper.sh
+      rego: |
+        package pdnonroot
+
+        violation[{"msg": msg}] {
+          field := ["containers", "initContainers", "ephemeralContainers"][_]
+          container := input.review.object.spec[field][_]
+          ctx := object.get(container, "securityContext", {})
+          object.get(ctx, "runAsNonRoot", false) != true
+          msg := sprintf("pd-nonroot failed for %s", [container.name])
+        }
+---
+apiVersion: templates.gatekeeper.sh/v1
+kind: ConstraintTemplate
+metadata:
+  name: pdreadonlyroot
+spec:
+  crd:
+    spec:
+      names:
+        kind: PDReadOnlyRoot
+      validation:
+        openAPIV3Schema:
+          type: object
+  targets:
+    - target: admission.k8s.gatekeeper.sh
+      rego: |
+        package pdreadonlyroot
+
+        violation[{"msg": msg}] {
+          field := ["containers", "initContainers", "ephemeralContainers"][_]
+          container := input.review.object.spec[field][_]
+          ctx := object.get(container, "securityContext", {})
+          object.get(ctx, "readOnlyRootFilesystem", false) != true
+          msg := sprintf("pd-readonly-root failed for %s", [container.name])
+        }
