@@ -1,0 +1,58 @@
+<mxfile host="Electron">
+  <diagram name="Контекст системы" id="p0">
+    <mxGraphModel dx="2054" dy="1201" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1780" pageHeight="890" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <object label="&lt;b style=&quot;font-size:17px&quot;&gt;Собственник / жилец&lt;/b&gt;&lt;div style=&quot;font-size:12px&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px&quot;&gt;Принимает звонок, управляет доступом, регистрирует лицо или автомобиль&lt;/div&gt;" id="user">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=1;spacing=5;" vertex="1">
+            <mxGeometry height="200" width="290" x="45" y="310" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="pd" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];spacing=5;" value="&lt;b style=&quot;font-size:17px&quot;&gt;PropDevelopment · ЖКУ&lt;/b&gt;&lt;div style=&quot;font-size:12px&quot;&gt;[Программная система]&lt;/div&gt;&lt;div style=&quot;font-size:14px&quot;&gt;Через действующее приложение предоставляет доступ к дому и парковке. Проверяет полномочия и принимает решение об открытии&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="350" x="560" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="partner" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];spacing=5;" value="&lt;b style=&quot;font-size:17px&quot;&gt;Платформа «Умный дом»&lt;/b&gt;&lt;div style=&quot;font-size:12px&quot;&gt;[Внешняя система партнёра]&lt;/div&gt;&lt;div style=&quot;font-size:14px&quot;&gt;Обслуживает звонки, распознаёт лица и номера, исполняет разрешённые команды&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="340" x="1190" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="door" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];spacing=5;" value="&lt;b style=&quot;font-size:17px&quot;&gt;Интеллектуальный домофон&lt;/b&gt;&lt;div style=&quot;font-size:12px&quot;&gt;[Внешнее устройство]&lt;/div&gt;&lt;div style=&quot;font-size:14px&quot;&gt;Камера, вызов и замок&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="320" x="1200" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="gate" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];spacing=5;" value="&lt;b style=&quot;font-size:17px&quot;&gt;Интеллектуальный шлагбаум&lt;/b&gt;&lt;div style=&quot;font-size:12px&quot;&gt;[Внешнее устройство]&lt;/div&gt;&lt;div style=&quot;font-size:14px&quot;&gt;Камера и привод&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="320" x="1200" y="640" as="geometry" />
+        </mxCell>
+        <object label="&lt;b style=&quot;font-size:17px&quot;&gt;Посетитель или жилец&lt;/b&gt;&lt;div style=&quot;font-size:12px&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px&quot;&gt;Звонит или подходит к камере&lt;/div&gt;" id="guest">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=1;spacing=5;" vertex="1">
+            <mxGeometry height="168" width="350" x="560" y="76" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;b style=&quot;font-size:17px&quot;&gt;Водитель\авто&lt;/b&gt;&lt;div style=&quot;font-size:12px&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px&quot;&gt;Подъезжает к шлагбауму&lt;/div&gt;" id="driver">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=1;spacing=5;" vertex="1">
+            <mxGeometry height="168" width="350" x="560" y="605" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="rel10" edge="1" parent="1" source="user" style="edgeStyle=none;rounded=1;strokeColor=#454545;strokeWidth=2;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontSize=14;fontColor=#163850;labelBackgroundColor=#FFFFFF;html=0;startArrow=block;" target="pd" value="Звонок, видео,&#xa;команды и разрешения">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel11" edge="1" parent="1" source="guest" style="edgeStyle=none;rounded=1;strokeColor=#454545;strokeWidth=2;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontSize=14;fontColor=#163850;labelBackgroundColor=#FFFFFF;html=0;" target="door" value="Вызов или лицо в кадре">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel12" edge="1" parent="1" source="driver" style="edgeStyle=none;rounded=1;strokeColor=#454545;strokeWidth=2;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontSize=14;fontColor=#163850;labelBackgroundColor=#FFFFFF;html=0;" target="gate" value="Номер автомобиля в кадре">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel13" edge="1" parent="1" source="pd" style="edgeStyle=none;rounded=1;strokeColor=#454545;strokeWidth=2;endArrow=block;exitX=1;exitY=0.3;entryX=0;entryY=0.3;fontSize=14;fontColor=#163850;labelBackgroundColor=#FFFFFF;html=0;" target="partner" value="Регистрация, команды">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel14" edge="1" parent="1" source="partner" style="edgeStyle=none;rounded=1;strokeColor=#454545;strokeWidth=2;endArrow=block;exitX=0;exitY=0.7;entryX=1;entryY=0.7;fontSize=14;fontColor=#163850;labelBackgroundColor=#FFFFFF;html=0;" target="pd" value="Вызовы, результаты распознавания,&#xa;статус">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel15" edge="1" parent="1" source="door" style="edgeStyle=none;rounded=1;strokeColor=#454545;strokeWidth=2;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=14;fontColor=#163850;labelBackgroundColor=#FFFFFF;html=0;startArrow=block;" target="partner" value="Вызов, видео / открытие">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel16" edge="1" parent="1" source="gate" style="edgeStyle=none;rounded=1;strokeColor=#454545;strokeWidth=2;endArrow=block;exitX=0.5;exitY=0;entryX=0.5;entryY=1;fontSize=14;fontColor=#163850;labelBackgroundColor=#FFFFFF;html=0;startArrow=block;" target="partner" value="Номер / подъём шлагбаума">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
